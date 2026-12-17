@@ -1,0 +1,1514 @@
+{
+ "jobName": "sample-gajar-halwa",
+ "status": "COMPLETED",
+ "results": {
+  "language_code": "hi-IN",
+  "transcripts": [
+   {
+    "transcript": "Aaj hum gajar ka halwa banayenge. Ek kilo gajar ko dho ke chheel lo aur kaddukas kar lo. Kadhai mein do chammach ghee daalo. Ab gajar daal do aur bhuno. Das minute tak chalate raho jab tak rang thoda gehra na ho jaye, aisa dikhna chahiye. Ab ek litre doodh daalo. Doodh ko ubalne do aur pakne do jab tak gaadha na ho jaye. Bees minute lagenge, beech beech mein chalate raho. Ab cheeni daalo, andaaz se, thoda sa. Thodi si elaichi bhi daal do, khushboo aayegi. Ab thoda sa ghee aur daalo, itna, aur bhuno jab tak ghee chhodne lage. Upar se kaju badam se sajao. Halwa tayyar hai."
+   }
+  ],
+  "items": [
+   {
+    "type": "pronunciation",
+    "start_time": "0.50",
+    "end_time": "0.82",
+    "alternatives": [
+     {
+      "content": "Aaj",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "0.88",
+    "end_time": "1.20",
+    "alternatives": [
+     {
+      "content": "hum",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "1.26",
+    "end_time": "1.58",
+    "alternatives": [
+     {
+      "content": "gajar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "1.64",
+    "end_time": "1.96",
+    "alternatives": [
+     {
+      "content": "ka",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "2.02",
+    "end_time": "2.34",
+    "alternatives": [
+     {
+      "content": "halwa",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "2.40",
+    "end_time": "2.72",
+    "alternatives": [
+     {
+      "content": "banayenge",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "3.50",
+    "end_time": "3.82",
+    "alternatives": [
+     {
+      "content": "Ek",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "3.88",
+    "end_time": "4.20",
+    "alternatives": [
+     {
+      "content": "kilo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "4.26",
+    "end_time": "4.58",
+    "alternatives": [
+     {
+      "content": "gajar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "4.64",
+    "end_time": "4.96",
+    "alternatives": [
+     {
+      "content": "ko",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "5.02",
+    "end_time": "5.34",
+    "alternatives": [
+     {
+      "content": "dho",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "5.40",
+    "end_time": "5.72",
+    "alternatives": [
+     {
+      "content": "ke",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "5.78",
+    "end_time": "6.10",
+    "alternatives": [
+     {
+      "content": "chheel",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "6.16",
+    "end_time": "6.48",
+    "alternatives": [
+     {
+      "content": "lo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "6.54",
+    "end_time": "6.86",
+    "alternatives": [
+     {
+      "content": "aur",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "6.92",
+    "end_time": "7.24",
+    "alternatives": [
+     {
+      "content": "kaddukas",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "7.30",
+    "end_time": "7.62",
+    "alternatives": [
+     {
+      "content": "kar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "7.68",
+    "end_time": "8.00",
+    "alternatives": [
+     {
+      "content": "lo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "9.00",
+    "end_time": "9.32",
+    "alternatives": [
+     {
+      "content": "Kadhai",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "9.38",
+    "end_time": "9.70",
+    "alternatives": [
+     {
+      "content": "mein",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "9.76",
+    "end_time": "10.08",
+    "alternatives": [
+     {
+      "content": "do",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "10.14",
+    "end_time": "10.46",
+    "alternatives": [
+     {
+      "content": "chammach",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "10.52",
+    "end_time": "10.84",
+    "alternatives": [
+     {
+      "content": "ghee",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "10.90",
+    "end_time": "11.22",
+    "alternatives": [
+     {
+      "content": "daalo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "13.00",
+    "end_time": "13.32",
+    "alternatives": [
+     {
+      "content": "Ab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "13.38",
+    "end_time": "13.70",
+    "alternatives": [
+     {
+      "content": "gajar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "13.76",
+    "end_time": "14.08",
+    "alternatives": [
+     {
+      "content": "daal",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "14.14",
+    "end_time": "14.46",
+    "alternatives": [
+     {
+      "content": "do",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "14.52",
+    "end_time": "14.84",
+    "alternatives": [
+     {
+      "content": "aur",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "14.90",
+    "end_time": "15.22",
+    "alternatives": [
+     {
+      "content": "bhuno",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "17.00",
+    "end_time": "17.32",
+    "alternatives": [
+     {
+      "content": "Das",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "17.38",
+    "end_time": "17.70",
+    "alternatives": [
+     {
+      "content": "minute",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "17.76",
+    "end_time": "18.08",
+    "alternatives": [
+     {
+      "content": "tak",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "18.14",
+    "end_time": "18.46",
+    "alternatives": [
+     {
+      "content": "chalate",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "18.52",
+    "end_time": "18.84",
+    "alternatives": [
+     {
+      "content": "raho",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "18.90",
+    "end_time": "19.22",
+    "alternatives": [
+     {
+      "content": "jab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "19.28",
+    "end_time": "19.60",
+    "alternatives": [
+     {
+      "content": "tak",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "19.66",
+    "end_time": "19.98",
+    "alternatives": [
+     {
+      "content": "rang",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "20.04",
+    "end_time": "20.36",
+    "alternatives": [
+     {
+      "content": "thoda",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "20.42",
+    "end_time": "20.74",
+    "alternatives": [
+     {
+      "content": "gehra",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "20.80",
+    "end_time": "21.12",
+    "alternatives": [
+     {
+      "content": "na",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "21.18",
+    "end_time": "21.50",
+    "alternatives": [
+     {
+      "content": "ho",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "21.56",
+    "end_time": "21.88",
+    "alternatives": [
+     {
+      "content": "jaye",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "21.94",
+    "end_time": "22.26",
+    "alternatives": [
+     {
+      "content": "aisa",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "22.32",
+    "end_time": "22.64",
+    "alternatives": [
+     {
+      "content": "dikhna",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "22.70",
+    "end_time": "23.02",
+    "alternatives": [
+     {
+      "content": "chahiye",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "25.00",
+    "end_time": "25.32",
+    "alternatives": [
+     {
+      "content": "Ab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "25.38",
+    "end_time": "25.70",
+    "alternatives": [
+     {
+      "content": "ek",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "25.76",
+    "end_time": "26.08",
+    "alternatives": [
+     {
+      "content": "litre",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "26.14",
+    "end_time": "26.46",
+    "alternatives": [
+     {
+      "content": "doodh",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "26.52",
+    "end_time": "26.84",
+    "alternatives": [
+     {
+      "content": "daalo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "29.00",
+    "end_time": "29.32",
+    "alternatives": [
+     {
+      "content": "Doodh",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "29.38",
+    "end_time": "29.70",
+    "alternatives": [
+     {
+      "content": "ko",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "29.76",
+    "end_time": "30.08",
+    "alternatives": [
+     {
+      "content": "ubalne",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "30.14",
+    "end_time": "30.46",
+    "alternatives": [
+     {
+      "content": "do",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "30.52",
+    "end_time": "30.84",
+    "alternatives": [
+     {
+      "content": "aur",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "30.90",
+    "end_time": "31.22",
+    "alternatives": [
+     {
+      "content": "pakne",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "31.28",
+    "end_time": "31.60",
+    "alternatives": [
+     {
+      "content": "do",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "31.66",
+    "end_time": "31.98",
+    "alternatives": [
+     {
+      "content": "jab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "32.04",
+    "end_time": "32.36",
+    "alternatives": [
+     {
+      "content": "tak",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "32.42",
+    "end_time": "32.74",
+    "alternatives": [
+     {
+      "content": "gaadha",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "32.80",
+    "end_time": "33.12",
+    "alternatives": [
+     {
+      "content": "na",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "33.18",
+    "end_time": "33.50",
+    "alternatives": [
+     {
+      "content": "ho",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "33.56",
+    "end_time": "33.88",
+    "alternatives": [
+     {
+      "content": "jaye",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "36.00",
+    "end_time": "36.32",
+    "alternatives": [
+     {
+      "content": "Bees",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "36.38",
+    "end_time": "36.70",
+    "alternatives": [
+     {
+      "content": "minute",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "36.76",
+    "end_time": "37.08",
+    "alternatives": [
+     {
+      "content": "lagenge",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "37.14",
+    "end_time": "37.46",
+    "alternatives": [
+     {
+      "content": "beech",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "37.52",
+    "end_time": "37.84",
+    "alternatives": [
+     {
+      "content": "beech",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "37.90",
+    "end_time": "38.22",
+    "alternatives": [
+     {
+      "content": "mein",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "38.28",
+    "end_time": "38.60",
+    "alternatives": [
+     {
+      "content": "chalate",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "38.66",
+    "end_time": "38.98",
+    "alternatives": [
+     {
+      "content": "raho",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "41.00",
+    "end_time": "41.32",
+    "alternatives": [
+     {
+      "content": "Ab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "41.38",
+    "end_time": "41.70",
+    "alternatives": [
+     {
+      "content": "cheeni",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "41.76",
+    "end_time": "42.08",
+    "alternatives": [
+     {
+      "content": "daalo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "42.14",
+    "end_time": "42.46",
+    "alternatives": [
+     {
+      "content": "andaaz",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "42.52",
+    "end_time": "42.84",
+    "alternatives": [
+     {
+      "content": "se",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "42.90",
+    "end_time": "43.22",
+    "alternatives": [
+     {
+      "content": "thoda",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "43.28",
+    "end_time": "43.60",
+    "alternatives": [
+     {
+      "content": "sa",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "46.00",
+    "end_time": "46.32",
+    "alternatives": [
+     {
+      "content": "Thodi",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "46.38",
+    "end_time": "46.70",
+    "alternatives": [
+     {
+      "content": "si",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "46.76",
+    "end_time": "47.08",
+    "alternatives": [
+     {
+      "content": "elaichi",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "47.14",
+    "end_time": "47.46",
+    "alternatives": [
+     {
+      "content": "bhi",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "47.52",
+    "end_time": "47.84",
+    "alternatives": [
+     {
+      "content": "daal",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "47.90",
+    "end_time": "48.22",
+    "alternatives": [
+     {
+      "content": "do",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "48.28",
+    "end_time": "48.60",
+    "alternatives": [
+     {
+      "content": "khushboo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "48.66",
+    "end_time": "48.98",
+    "alternatives": [
+     {
+      "content": "aayegi",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "51.00",
+    "end_time": "51.32",
+    "alternatives": [
+     {
+      "content": "Ab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "51.38",
+    "end_time": "51.70",
+    "alternatives": [
+     {
+      "content": "thoda",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "51.76",
+    "end_time": "52.08",
+    "alternatives": [
+     {
+      "content": "sa",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "52.14",
+    "end_time": "52.46",
+    "alternatives": [
+     {
+      "content": "ghee",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "52.52",
+    "end_time": "52.84",
+    "alternatives": [
+     {
+      "content": "aur",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "52.90",
+    "end_time": "53.22",
+    "alternatives": [
+     {
+      "content": "daalo",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "53.28",
+    "end_time": "53.60",
+    "alternatives": [
+     {
+      "content": "itna",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ",",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "53.66",
+    "end_time": "53.98",
+    "alternatives": [
+     {
+      "content": "aur",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "54.04",
+    "end_time": "54.36",
+    "alternatives": [
+     {
+      "content": "bhuno",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "54.42",
+    "end_time": "54.74",
+    "alternatives": [
+     {
+      "content": "jab",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "54.80",
+    "end_time": "55.12",
+    "alternatives": [
+     {
+      "content": "tak",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "55.18",
+    "end_time": "55.50",
+    "alternatives": [
+     {
+      "content": "ghee",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "55.56",
+    "end_time": "55.88",
+    "alternatives": [
+     {
+      "content": "chhodne",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "55.94",
+    "end_time": "56.26",
+    "alternatives": [
+     {
+      "content": "lage",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "57.50",
+    "end_time": "57.82",
+    "alternatives": [
+     {
+      "content": "Upar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "57.88",
+    "end_time": "58.20",
+    "alternatives": [
+     {
+      "content": "se",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "58.26",
+    "end_time": "58.58",
+    "alternatives": [
+     {
+      "content": "kaju",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "58.64",
+    "end_time": "58.96",
+    "alternatives": [
+     {
+      "content": "badam",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "59.02",
+    "end_time": "59.34",
+    "alternatives": [
+     {
+      "content": "se",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "59.40",
+    "end_time": "59.72",
+    "alternatives": [
+     {
+      "content": "sajao",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "59.78",
+    "end_time": "60.10",
+    "alternatives": [
+     {
+      "content": "Halwa",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "60.16",
+    "end_time": "60.48",
+    "alternatives": [
+     {
+      "content": "tayyar",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "pronunciation",
+    "start_time": "60.54",
+    "end_time": "60.86",
+    "alternatives": [
+     {
+      "content": "hai",
+      "confidence": "0.95"
+     }
+    ],
+    "language_code": "hi-IN"
+   },
+   {
+    "type": "punctuation",
+    "alternatives": [
+     {
+      "content": ".",
+      "confidence": "0.0"
+     }
+    ]
+   }
+  ]
+ }
+}
