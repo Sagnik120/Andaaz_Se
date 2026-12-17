@@ -1,0 +1,3 @@
+# Optional: only needed when RECIPE_ENGINE=strands (uses Amazon Bedrock -> may incur cost)
+-r requirements.txt
+strands-agents>=1.0
