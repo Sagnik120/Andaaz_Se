@@ -42,6 +42,9 @@ def build_container(s: Settings) -> Container:
         from app.services.transcription.aws_transcribe import AwsTranscriber
         transcriber: Transcriber = AwsTranscriber(storage, s.aws_region, s.transcribe_language_list,
                                                   s.transcribe_poll_seconds, s.transcribe_timeout_seconds)
+    elif s.transcriber == "whisper":
+        from app.services.transcription.whisper_local import WhisperTranscriber
+        transcriber = WhisperTranscriber(storage, s.whisper_model, s.whisper_language)
     else:
         from app.services.transcription.mock import MockTranscriber
         transcriber = MockTranscriber(s.mock_transcript_path)

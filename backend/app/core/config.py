@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
     storage_backend: Literal["local", "s3"] = "local"
-    transcriber: Literal["mock", "aws"] = "mock"
+    transcriber: Literal["mock", "aws", "whisper"] = "mock"
     recipe_engine: Literal["rules", "strands"] = "rules"
     repository: Literal["local", "dynamodb"] = "local"
 
@@ -32,6 +32,8 @@ class Settings(BaseSettings):
     transcribe_languages: str = "hi-IN,en-IN"
     transcribe_poll_seconds: float = 5.0
     transcribe_timeout_seconds: float = 900.0
+    whisper_model: str = "small"       # tiny | base | small | medium (bigger = better Hindi, slower)
+    whisper_language: str = "hi"       # "hi" for Hindi/Hinglish, "" = auto-detect
     bedrock_model_id: str = "apac.amazon.nova-lite-v1:0"
 
     @property

@@ -1,0 +1,4 @@
+# Optional: free local speech-to-text (TRANSCRIBER=whisper). Downloads a model once (~500 MB for "small").
+-r requirements.txt
+faster-whisper>=1.1
+numpy
