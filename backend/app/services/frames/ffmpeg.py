@@ -48,3 +48,12 @@ class FFmpeg:
         if proc.returncode != 0 or not out.exists():
             raise FFmpegError(f"Frame extraction failed at {timestamp}s: {proc.stderr[-400:]}")
         return out
+
+    def audio_pcm16k(self, video: Path) -> bytes:
+        """Decode the audio track to 16 kHz mono float32 PCM (what Whisper expects)."""
+        proc = subprocess.run([self.bin, "-hide_banner", "-loglevel", "error", "-i", str(video),
+                               "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                              capture_output=True, timeout=600)
+        if proc.returncode != 0:
+            raise FFmpegError(f"Audio decode failed: {proc.stderr.decode(errors='ignore')[-400:]}")
+        return proc.stdout
