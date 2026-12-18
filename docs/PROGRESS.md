@@ -1,6 +1,6 @@
 # Progress tracker
 
-_Last updated: 2026-12-17 (Day 1)_
+_Last updated: 2026-12-18 (Day 2)_
 
 ## ✅ Done: basic local pipeline
 - [x] Repo structure and docs
@@ -17,11 +17,18 @@ _Last updated: 2026-12-17 (Day 1)_
 - [x] Tests: 38 backend (unit + integration, AWS mocked with moto), 5 frontend (vitest)
 
 ## ⏳ Next: AWS (see docs/aws/AWS_SETUP_GUIDE.md)
-- [ ] AWS account, budget alert, IAM user, CLI configured
-- [ ] S3 bucket and CORS, DynamoDB table
+- [x] AWS account and zero-spend budget
+- [x] AWS CLI installed (v2.44)
+- [x] Setup scripts written (`infra/aws/00-04, 99`)
+- [x] Admin IAM user and `aws login` (Phase 1)
+- [x] S3 bucket, DynamoDB table, IAM role created; verified (all checks pass except Transcribe)
+- [x] Fixed: `botocore[crt]` added (needed for `aws login` credentials)
+- [x] Added `TRANSCRIBER=whisper`: free local speech-to-text, because the account is on the Free plan (no card for the Paid plan)
+- [ ] Phase 5a: run the sample with S3 + DynamoDB
+- [ ] Find or record a real Hinglish test video (.mp4, 1-3 min)
 - [ ] Run the backend locally against real S3, Transcribe and DynamoDB
 - [ ] Bedrock model access, then try `RECIPE_ENGINE=strands`
-- [ ] Deploy the backend (App Runner or EC2) and the frontend (Amplify)
+- [ ] Deploy the backend (EC2 + CloudFront) and the frontend (Amplify)
 
 ## 💡 Later improvements
 - [ ] Record a real dadi video for the sample (the current one is synthetic colour blocks)

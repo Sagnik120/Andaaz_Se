@@ -31,6 +31,13 @@ npm run dev                         # http://localhost:3000
 4. **Share with family** copies the URL. Open it in another tab and the same recipe loads.
 5. Drag in any .mp4: it uploads, and you get a recipe (the transcript is still the sample, because the transcriber is mocked).
 
+## 3b. Real speech, free (Whisper)
+```bash
+cd backend && .venv/bin/pip install -r requirements-whisper.txt
+# .env: TRANSCRIBER=whisper
+```
+Restart the backend and upload a real Hinglish cooking .mp4.
+
 ## 4. API from the terminal (optional)
 ```bash
 curl -X POST localhost:8000/api/jobs/sample | python3 -m json.tool | head -40
